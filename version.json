@@ -1,10 +1,10 @@
 {
-  "version": "2.6.1",
-  "build": "667b067088dc",
-  "type": "feature",
-  "size": "206 KB",
+  "version": "2.6.2",
+  "build": "580019715066",
+  "type": "maintenance",
+  "size": "207 KB",
   "notes": [
-    "Added Paste Backup JSON inside Settings > Backup & Restore",
-    "Supports Merge or Replace all, strips markdown code fences, and accepts raw or {json} cloud wrapper"
+    "Hid platform profit split percentages from the dashboard (60/30/10 rules remain active in calculations)",
+    "Added automatic non-ZMW currency detection warning on amount and balance inputs"
   ]
 }
