@@ -1,0 +1,16 @@
+{
+  "version": "2.5.0",
+  "build": "f0603696564d",
+  "type": "feature",
+  "size": "182 KB",
+  "notes": [
+    "Installable offline PWA with automatic GitHub Pages updates",
+    "Private Backup & Restore: Export JSON, Share, Import (merge/replace), CSV export, and 7-day snapshots",
+    "Optional hashed 4-digit PIN lock",
+    "Transparent Platform Fund profit split (60% fund, 10% Ready to spend, 30% reserve)",
+    "Editable business capital, platform fund starting capital, and quick-add amounts",
+    "Offline Smart Weekly Money Review and instant coach answers",
+    "Restored Savings Goals and one-tap Charging/Songs quick-add buttons",
+    "Fixed zero-balance bug, HTML escaping, ID collisions, and platform deletion cleanup"
+  ]
+}
