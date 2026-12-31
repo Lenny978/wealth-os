@@ -1,11 +1,11 @@
 {
-  "version": "2.7.1",
-  "build": "f3b1b825d169",
-  "type": "feature",
-  "size": "261 KB",
+  "version": "2.7.2",
+  "build": "9c62a43fe187",
+  "type": "maintenance",
+  "size": "260 KB",
   "notes": [
-    "Liquid Glass design upgrade with a compact, glass-home dashboard",
-    "Preserved app records and standalone file backup",
-    "More reliable offline install and cache cleanup"
+    "Faster startup with no blocking external font request and a shorter splash",
+    "Smoother navigation with reduced glass blur and reused tab controls",
+    "Less recurring background work"
   ]
 }

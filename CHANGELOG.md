@@ -4,6 +4,11 @@ All notable changes to LΞØNΛRD Wealth OS.
 
 > The web edition shares every version below. Its extras: works offline, installs on a phone, and backs up to a file instead of the cloud.
 
+## v2.7.2 (maintenance)
+- Faster startup with no blocking external font request and a shorter splash
+- Smoother navigation with reduced glass blur and reused tab controls
+- Less recurring background work
+
 ## v2.7.1 (feature)
 - Liquid Glass design upgrade with a compact, glass-home dashboard
 - Preserved app records and standalone file backup
