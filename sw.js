@@ -1,12 +1,9 @@
-const CACHE = "wealth-os-2.5.1-140e7cf96a80";
+const CACHE = "wealth-os-2.6.0-95af23862ae1";
 const CORE = ["./index.html", "./manifest.json", "./icon-192.png"];
 
 self.addEventListener("install", e => {
   self.skipWaiting();
-  e.waitUntil(
-    caches.open(CACHE)
-      .then(c => c.addAll(CORE).catch(() => {}))
-  );
+  e.waitUntil(caches.open(CACHE).then(c => c.addAll(CORE).catch(() => {})));
 });
 
 self.addEventListener("activate", e => {
