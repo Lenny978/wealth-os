@@ -1,31 +1,50 @@
-# LΞØNΛRD Wealth OS
+# LΞØNΛRD Wealth OS (web edition)
 
-Offline-first Progressive Web App (PWA) for personal finance and mobile-money agent tracking in Zambia (`ZMW`).
+**Current version:** `v2.7.1` (build `f3b1b825d169`)
 
-**Current version:** `v2.7.0` (build `a83f0c91d547`)
+A private personal wealth manager for a mobile-money agent and small business owner (Zambian kwacha, K). It runs entirely in the browser: no server, no build step, works offline, and installs on a phone like an app.
 
-## Live App
-Published via GitHub Pages at: **https://lenny978.github.io/wealth-os/**
+## Files
+| File | Purpose |
+|---|---|
+| `index.html` | The whole app |
+| `manifest.webmanifest` | Lets the phone install it as an app |
+| `sw.js` | Makes it work offline and update itself |
+| `icon-180.png`, `icon-192.png`, `icon-512.png` | App icons |
+| `CHANGELOG.md` | Version history |
 
-## Privacy & Backups
-- Financial records are stored in this browser's `localStorage`; they are not uploaded to this repository.
-- The built-in review and coach calculate on this device. When using a Claude-backed review or answer, the app sends a financial summary and your question only after you press the relevant button.
-- Built-in **Backup & Restore** in Settings includes:
-  - One-tap **Export JSON** & **Share file**
-  - **Import (Merge)** or **Restore (Replace)** from any backup file
-  - Replace validates the backup and saves a recovery copy before changing records
-  - **Export CSV** for Excel / Google Sheets
-  - **7-day automatic daily snapshots** for instant recovery
-- Optional **4-digit PIN lock** stored as a SHA-256 hash on your device.
+Upload **all** of these files to the same folder of the repository.
 
-## Features
-- Daily opening & closing reconciliation (cash + float combined)
-- 10% Personal (`Ready to spend`) / 90% Business split with staged Passive & Portfolio income unlocking
-- Chronological Platform Fund ledger with transparent `60% fund / 10% personal / 30% reserve` profit split
-- Credits vs. cash loans tracking with partial payments & undo
-- Savings goals, Wealth goal pace tracker, and Cash flow runway forecast
-- Optional monthly personal-spending budget with a progress meter and warning (never blocks recording)
-- Offline Smart Weekly Money Review & instant coach Q&A
-- One-tap Charging & Songs quick-add buttons
-- Installable to Android / iOS home screen with automatic update detection via `version.json`
-- Offline cache installation must complete before replacing an existing app cache
+## Put it online (GitHub Pages)
+1. Create a repository and upload the files above.
+2. **Settings → Pages → Build and deployment**: source **Deploy from a branch**, branch **main**, folder **/ (root)**, then Save.
+3. After a minute your app is at `https://<your-username>.github.io/<repository-name>/`.
+
+## Install it on your phone
+- **Android (Chrome or Samsung Internet):** open the link, then menu → **Add to Home screen** or **Install app**.
+- **iPhone (Safari):** open the link, tap Share → **Add to Home Screen**.
+
+After the first load it opens instantly and works with no internet.
+
+## Your data and backups
+- Your records are stored only in your browser (key `mmgr-v3`). Nothing is uploaded anywhere.
+- Clearing browser data, or losing the phone, erases them. In **Settings → Backup & restore** tap **Download backup** regularly and keep the file safe (Google Drive, WhatsApp to yourself).
+- **Restore from file** adds any missing entries and never creates duplicates. The app reminds you when your last backup is more than two weeks old.
+- Records on the website and records in the Claude copy are separate, because each address has its own storage. Download a backup from one and restore it into the other to move your data.
+
+## Privacy
+`index.html` contains personal details (your name and birthday) used for the greeting and the birthday celebration. **Keep the repository private** unless you replace them first (`BDAY` and `NAME` near the top of the script). GitHub Pages on a private repository needs a paid GitHub plan.
+
+## Updating
+Upload a new `index.html` (and `sw.js` if provided). The app picks it up the next time you open it online. In **Settings → App** tap **Get the latest version** to force it.
+
+## What is different from the Claude version
+Cloud backup and the in-app update check only exist inside Claude. This edition replaces them with file backup and offline updating. Calculations, screens, celebrations and design are identical.
+
+## Quality checks used for each release
+- Net worth cross-checked against an independent ledger over simulated months of activity.
+- Special-day logic tested on simulated dates.
+- Offline use, install files, backup download and restore tested in a real browser.
+- Random-tap stress tests in a real browser, checking for script errors and corrupted data.
+
+This is a personal record-keeping tool, not financial advice.

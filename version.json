@@ -1,13 +1,11 @@
 {
-  "version": "2.7.0",
-  "build": "a83f0c91d547",
+  "version": "2.7.1",
+  "build": "f3b1b825d169",
   "type": "feature",
-  "size": "212 KB",
+  "size": "261 KB",
   "notes": [
-    "Optional monthly personal-spending budget with a live progress meter and over-budget warning",
-    "Safer backup imports: validate before applying and keep a restorable copy before replacing data",
-    "Reject malformed amounts instead of silently parsing a valid-looking prefix",
-    "Improved keyboard and screen-reader navigation",
+    "Liquid Glass design upgrade with a compact, glass-home dashboard",
+    "Preserved app records and standalone file backup",
     "More reliable offline install and cache cleanup"
   ]
 }
