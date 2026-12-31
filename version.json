@@ -1,10 +1,13 @@
 {
-  "version": "2.6.2",
-  "build": "580019715066",
-  "type": "maintenance",
-  "size": "207 KB",
+  "version": "2.7.0",
+  "build": "a83f0c91d547",
+  "type": "feature",
+  "size": "212 KB",
   "notes": [
-    "Hid platform profit split percentages from the dashboard (60/30/10 rules remain active in calculations)",
-    "Added automatic non-ZMW currency detection warning on amount and balance inputs"
+    "Optional monthly personal-spending budget with a live progress meter and over-budget warning",
+    "Safer backup imports: validate before applying and keep a restorable copy before replacing data",
+    "Reject malformed amounts instead of silently parsing a valid-looking prefix",
+    "Improved keyboard and screen-reader navigation",
+    "More reliable offline install and cache cleanup"
   ]
 }
