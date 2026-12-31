@@ -2,7 +2,7 @@
 
 Offline-first Progressive Web App (PWA) for personal finance and mobile-money agent tracking in Zambia (`ZMW`).
 
-**Current version:** `v2.6.0` (build `95af23862ae1`)
+**Current version:** `v2.6.1` (build `667b067088dc`)
 
 ## Live App
 Published via GitHub Pages at: **https://lenny978.github.io/wealth-os/**

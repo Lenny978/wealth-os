@@ -1,4 +1,4 @@
-const CACHE = "wealth-os-2.6.0-95af23862ae1";
+const CACHE = "wealth-os-2.6.1-667b067088dc";
 const CORE = ["./index.html", "./manifest.json", "./icon-192.png"];
 
 self.addEventListener("install", e => {

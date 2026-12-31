@@ -1,15 +1,10 @@
 {
-  "version": "2.6.0",
-  "build": "95af23862ae1",
+  "version": "2.6.1",
+  "build": "667b067088dc",
   "type": "feature",
-  "size": "205 KB",
+  "size": "206 KB",
   "notes": [
-    "Automatic Special-Day Celebration Engine (zero toggles or date pickers)",
-    "3-beat luxury private-bank Birthday celebration locked to 25 April 2004",
-    "Commission Day (1st of every month) with gold shimmer, coin-tick sound, and live commission metrics",
-    "Christmas (25 December) with calm parallax snowfall, refined garlands, and capital-preservation brief",
-    "New Year (1 January) with radial bursts, YoY performance delta, and working Set Wealth Goal CTA",
-    "Reconciliation-aware deferral, grace-period Escape/outside-tap dismissal, and reduced-motion support",
-    "Standardized private-wealth financial terminology across UI, reports, alerts, and CSV/Share exports"
+    "Added Paste Backup JSON inside Settings > Backup & Restore",
+    "Supports Merge or Replace all, strips markdown code fences, and accepts raw or {json} cloud wrapper"
   ]
 }
