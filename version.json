@@ -1,16 +1,12 @@
 {
-  "version": "2.5.0",
-  "build": "f0603696564d",
-  "type": "feature",
+  "version": "2.5.1",
+  "build": "140e7cf96a80",
+  "type": "maintenance",
   "size": "182 KB",
   "notes": [
-    "Installable offline PWA with automatic GitHub Pages updates",
-    "Private Backup & Restore: Export JSON, Share, Import (merge/replace), CSV export, and 7-day snapshots",
-    "Optional hashed 4-digit PIN lock",
-    "Transparent Platform Fund profit split (60% fund, 10% Ready to spend, 30% reserve)",
-    "Editable business capital, platform fund starting capital, and quick-add amounts",
-    "Offline Smart Weekly Money Review and instant coach answers",
-    "Restored Savings Goals and one-tap Charging/Songs quick-add buttons",
-    "Fixed zero-balance bug, HTML escaping, ID collisions, and platform deletion cleanup"
+    "Faster app install and startup: removed duplicate offline caching",
+    "Shrank PNG app icons by ~78% (11KB -> 2.4KB, 30KB -> 6.2KB)",
+    "Made Google Fonts non-blocking so the app opens immediately on slow mobile data",
+    "Cleaner manifest.json with explicit id and separate any/maskable icons"
   ]
 }

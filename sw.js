@@ -1,9 +1,12 @@
-const CACHE = "wealth-os-2.5.0-f0603696564d";
-const CORE = ["./", "./index.html", "./manifest.json", "./icon.svg", "./icon-192.png", "./icon-512.png"];
+const CACHE = "wealth-os-2.5.1-140e7cf96a80";
+const CORE = ["./index.html", "./manifest.json", "./icon-192.png"];
 
 self.addEventListener("install", e => {
   self.skipWaiting();
-  e.waitUntil(caches.open(CACHE).then(c => c.addAll(CORE).catch(() => {})));
+  e.waitUntil(
+    caches.open(CACHE)
+      .then(c => c.addAll(CORE).catch(() => {}))
+  );
 });
 
 self.addEventListener("activate", e => {
@@ -20,19 +23,16 @@ self.addEventListener("fetch", e => {
   const url = new URL(req.url);
   if (url.origin !== location.origin) return;
 
-  // Always check network first for version.json so update prompts stay fresh
   if (url.pathname.endsWith("version.json")) {
     e.respondWith(fetch(req, { cache: "no-store" }));
     return;
   }
 
-  // Network-first for HTML navigation, cache fallback when offline
   if (req.mode === "navigate" || url.pathname.endsWith(".html") || url.pathname.endsWith("/")) {
     e.respondWith(
       fetch(req)
         .then(res => {
-          const copy = res.clone();
-          caches.open(CACHE).then(c => c.put("./index.html", copy));
+          if (res && res.ok) caches.open(CACHE).then(c => c.put("./index.html", res.clone()));
           return res;
         })
         .catch(() => caches.match("./index.html"))
@@ -40,14 +40,18 @@ self.addEventListener("fetch", e => {
     return;
   }
 
-  // Cache-first for icons/manifest, updating in background
   e.respondWith(
     caches.match(req).then(hit => {
-      const net = fetch(req).then(res => {
+      if (hit) {
+        fetch(req).then(res => {
+          if (res && res.ok) caches.open(CACHE).then(c => c.put(req, res.clone()));
+        }).catch(() => {});
+        return hit;
+      }
+      return fetch(req).then(res => {
         if (res && res.ok) caches.open(CACHE).then(c => c.put(req, res.clone()));
         return res;
-      }).catch(() => hit);
-      return hit || net;
+      });
     })
   );
 });
