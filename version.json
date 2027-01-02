@@ -1,10 +1,10 @@
 {
-  "version": "2.8.2",
-  "build": "bc0919425441",
-  "type": "maintenance",
-  "size": "455 KB",
+  "version": "2.8.3",
+  "build": "232942d16032",
+  "type": "feature",
+  "size": "461 KB",
   "notes": [
-    "Removed the large blank desktop header gap so each section starts near the top",
-    "Kept the top controls compact and navigation anchored consistently at the bottom"
+    "Added a cross-section HUD with your level, streak, Ready to spend, Platform fund, and daily financial health",
+    "Plus buttons open the existing Revenue and Invest actions"
   ]
 }

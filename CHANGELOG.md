@@ -4,6 +4,10 @@ All notable changes to MØNΞTRΛ.
 
 > The web edition shares every version below. Its extras: works offline, installs on a phone, and backs up to a file instead of the cloud.
 
+## v2.8.3 (feature)
+- Added a cross-section HUD with your level, streak, Ready to spend, Platform fund, and daily financial health
+- Plus buttons open the existing Revenue and Invest actions
+
 ## v2.8.2 (maintenance)
 - Removed the large blank desktop header gap so each section starts near the top
 - Kept the top controls compact and navigation anchored consistently at the bottom
