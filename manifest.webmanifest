@@ -1,6 +1,6 @@
 {
- "name": "LΞØNΛRD Wealth OS",
- "short_name": "Wealth OS",
+ "name": "MØNΞTRΛ",
+ "short_name": "MØNΞTRΛ",
  "description": "Private wealth manager for your business and investments",
  "start_url": "./",
  "scope": "./",
@@ -20,12 +20,6 @@
    "sizes": "512x512",
    "type": "image/png",
    "purpose": "any"
-  },
-  {
-   "src": "icon-512.png",
-   "sizes": "512x512",
-   "type": "image/png",
-   "purpose": "maskable"
   }
  ]
 }

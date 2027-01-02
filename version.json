@@ -1,11 +1,11 @@
 {
-  "version": "2.7.2",
-  "build": "9c62a43fe187",
-  "type": "maintenance",
-  "size": "260 KB",
+  "version": "2.8.0",
+  "build": "7e8eb7dde2fb",
+  "type": "feature",
+  "size": "454 KB",
   "notes": [
-    "Faster startup with no blocking external font request and a shorter splash",
-    "Smoother navigation with reduced glass blur and reused tab controls",
-    "Less recurring background work"
+    "Rebranded as MØNΞTRΛ while preserving the LΞØNΛRD welcome wordmark",
+    "Centered, refined welcome header and clearer home-screen visual hierarchy",
+    "More consistent glass surfaces, touch feedback, and accessibility refinements"
   ]
 }

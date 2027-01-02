@@ -1,6 +1,6 @@
-# LΞØNΛRD Wealth OS (web edition)
+# MØNΞTRΛ (web edition)
 
-**Current version:** `v2.7.2` (build `9c62a43fe187`)
+**Current version:** `v2.8.0` (build `7e8eb7dde2fb`)
 
 A private personal wealth manager for a mobile-money agent and small business owner (Zambian kwacha, K). It runs entirely in the browser: no server, no build step, works offline, and installs on a phone like an app.
 
@@ -10,6 +10,7 @@ A private personal wealth manager for a mobile-money agent and small business ow
 | `index.html` | The whole app |
 | `manifest.webmanifest` | Lets the phone install it as an app |
 | `sw.js` | Makes it work offline and update itself |
+| `1798864198404.png` | Original transparent app-mark artwork |
 | `icon-180.png`, `icon-192.png`, `icon-512.png` | App icons |
 | `CHANGELOG.md` | Version history |
 

@@ -1,8 +1,13 @@
-# Changelog
+# MØNΞTRΛ Changelog
 
-All notable changes to LΞØNΛRD Wealth OS.
+All notable changes to MØNΞTRΛ.
 
 > The web edition shares every version below. Its extras: works offline, installs on a phone, and backs up to a file instead of the cloud.
+
+## v2.8.0 (feature)
+- Rebranded as MØNΞTRΛ while preserving the LΞØNΛRD welcome wordmark
+- Centered, refined welcome header and clearer home-screen visual hierarchy
+- More consistent glass surfaces, touch feedback, and accessibility refinements
 
 ## v2.7.2 (maintenance)
 - Faster startup with no blocking external font request and a shorter splash
