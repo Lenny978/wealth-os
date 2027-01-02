@@ -1,11 +1,10 @@
 {
-  "version": "2.8.0",
-  "build": "7e8eb7dde2fb",
+  "version": "2.8.1",
+  "build": "332d0f83b168",
   "type": "feature",
-  "size": "454 KB",
+  "size": "455 KB",
   "notes": [
-    "Rebranded as MØNΞTRΛ while preserving the LΞØNΛRD welcome wordmark",
-    "Centered, refined welcome header and clearer home-screen visual hierarchy",
-    "More consistent glass surfaces, touch feedback, and accessibility refinements"
+    "A frosted-glass welcome pop-up now greets LΞØNΛRD for five seconds when the app opens",
+    "Home now starts with the Net Worth card instead of a permanent greeting"
   ]
 }
