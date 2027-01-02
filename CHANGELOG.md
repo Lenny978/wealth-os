@@ -4,6 +4,10 @@ All notable changes to MØNΞTRΛ.
 
 > The web edition shares every version below. Its extras: works offline, installs on a phone, and backs up to a file instead of the cloud.
 
+## v2.8.2 (maintenance)
+- Removed the large blank desktop header gap so each section starts near the top
+- Kept the top controls compact and navigation anchored consistently at the bottom
+
 ## v2.8.1 (feature)
 - A frosted-glass welcome pop-up now greets LΞØNΛRD for five seconds when the app opens
 - Home now starts with the Net Worth card instead of a permanent greeting

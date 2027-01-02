@@ -1,6 +1,6 @@
 # MØNΞTRΛ (web edition)
 
-**Current version:** `v2.8.1` (build `332d0f83b168`)
+**Current version:** `v2.8.2` (build `bc0919425441`)
 
 A private personal wealth manager for a mobile-money agent and small business owner (Zambian kwacha, K). It runs entirely in the browser: no server, no build step, works offline, and installs on a phone like an app.
 
